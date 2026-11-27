@@ -1,0 +1,6 @@
+{
+  "name": "SIMAM - Sistem Pencatatan Kendala",
+  "description": "Sistem Pencatatan Kendala (Issue Tracker) Aplikasi dan Server untuk SIMAM menggunakan React dan Firebase Firestore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
